@@ -1,0 +1,50 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+/build/
+dist/
+out/
+coverage/
+
+# Production or static outputs
+/public/build/
+*.map
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*.tmp
+
+# Caches
+.cache/
+.next/
+.nuxt/
+.parcel-cache/
+.sass-cache/
+
+# Misc
+bower_components/
+.tmp/
+.cache-loader/
+.pnp.*node_
